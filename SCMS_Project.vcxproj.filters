@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\person">
+      <UniqueIdentifier>{e954172a-7ee5-42f2-bcdf-39e69ac4b5b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\course">
+      <UniqueIdentifier>{73b7bfae-b713-4801-8725-02bc70a87aa3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\library">
+      <UniqueIdentifier>{7f9908f0-a0f8-41e7-84ec-0e0f6bbd2363}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\finance">
+      <UniqueIdentifier>{c85b0974-1a31-4c6f-878e-9cf886139a94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostel">
+      <UniqueIdentifier>{56bde491-70ab-48d4-a2f4-1c5896fbc426}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\utils">
+      <UniqueIdentifier>{69548272-1779-41e6-ab03-17c34eee7415}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="SCMS_Project.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Person.cpp">
+      <Filter>Source Files\person</Filter>
+    </ClCompile>
+    <ClCompile Include="Student.cpp">
+      <Filter>Source Files\person</Filter>
+    </ClCompile>
+    <ClCompile Include="GradStudent.cpp">
+      <Filter>Source Files\person</Filter>
+    </ClCompile>
+    <ClCompile Include="Faculty.cpp">
+      <Filter>Source Files\person</Filter>
+    </ClCompile>
+    <ClCompile Include="Staff.cpp">
+      <Filter>Source Files\person</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Course.cpp">
+      <Filter>Source Files\course</Filter>
+    </ClCompile>
+    <ClCompile Include="LibraryItem.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="Book.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="Journal.cpp">
+      <Filter>Source Files\library</Filter>
+    </ClCompile>
+    <ClCompile Include="Exceptions.cpp">
+      <Filter>Source Files\course</Filter>
+    </ClCompile>
+    <ClCompile Include="FeeRecord.cpp">
+      <Filter>Source Files\finance</Filter>
+    </ClCompile>
+    <ClCompile Include="Invoice.cpp">
+      <Filter>Source Files\finance</Filter>
+    </ClCompile>
+    <ClCompile Include="Room.cpp">
+      <Filter>Source Files\hostel</Filter>
+    </ClCompile>
+    <ClCompile Include="HostelBlock.cpp">
+      <Filter>Source Files\hostel</Filter>
+    </ClCompile>
+    <ClCompile Include="HostelManager.cpp">
+      <Filter>Source Files\hostel</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Reports.cpp">
+      <Filter>Source Files\utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Person.h">
+      <Filter>Source Files\person</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.h">
+      <Filter>Source Files\person</Filter>
+    </ClInclude>
+    <ClInclude Include="GradStudent.h">
+      <Filter>Source Files\person</Filter>
+    </ClInclude>
+    <ClInclude Include="Faculty.h">
+      <Filter>Source Files\person</Filter>
+    </ClInclude>
+    <ClInclude Include="Staff.h">
+      <Filter>Source Files\person</Filter>
+    </ClInclude>
+    <ClInclude Include="Course.h">
+      <Filter>Source Files\course</Filter>
+    </ClInclude>
+    <ClInclude Include="LibraryItem.h">
+      <Filter>Source Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="Book.h">
+      <Filter>Source Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="Journal.h">
+      <Filter>Source Files\library</Filter>
+    </ClInclude>
+    <ClInclude Include="Exceptions.h">
+      <Filter>Source Files\course</Filter>
+    </ClInclude>
+    <ClInclude Include="FeeRecord.h">
+      <Filter>Source Files\finance</Filter>
+    </ClInclude>
+    <ClInclude Include="Invoice.h">
+      <Filter>Source Files\finance</Filter>
+    </ClInclude>
+    <ClInclude Include="Accommodation.h">
+      <Filter>Source Files\hostel</Filter>
+    </ClInclude>
+    <ClInclude Include="Room.h">
+      <Filter>Source Files\hostel</Filter>
+    </ClInclude>
+    <ClInclude Include="HostelBlock.h">
+      <Filter>Source Files\hostel</Filter>
+    </ClInclude>
+    <ClInclude Include="Reportable.h">
+      <Filter>Source Files\hostel</Filter>
+    </ClInclude>
+    <ClInclude Include="HostelManager.h">
+      <Filter>Source Files\hostel</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Reports.h">
+      <Filter>Source Files\utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

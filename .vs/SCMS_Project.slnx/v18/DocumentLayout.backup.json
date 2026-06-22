@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Exceptions.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Course.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Journal.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Journal.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:LibraryItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:HostelBlock.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\SCMS_Project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:SCMS_Project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Reports.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Reports.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Utils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Utils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:HostelManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:HostelManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:HostelBlock.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Room.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Room.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reportable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Reportable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Accommodation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Accommodation.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Course.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:FeeRecord.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Invoice.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Invoice.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:FeeRecord.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Exceptions.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:LibraryItem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Staff.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Staff.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Faculty.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Faculty.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:GradStudent.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:GradStudent.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Person.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3B50CF1A-C3E8-450A-AA24-0A8C05D0A9D7}|SCMS_Project.vcxproj|solutionrelative:Person.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Course.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.cpp",
+              "RelativeDocumentMoniker": "Course.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.cpp",
+              "RelativeToolTip": "Course.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:58:58.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HostelBlock.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.h",
+              "RelativeDocumentMoniker": "HostelBlock.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.h",
+              "RelativeToolTip": "HostelBlock.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:45:56.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibraryItem.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.h",
+              "RelativeDocumentMoniker": "LibraryItem.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.h",
+              "RelativeToolTip": "LibraryItem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T11:06:45.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Journal.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.h",
+              "RelativeDocumentMoniker": "Journal.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.h",
+              "RelativeToolTip": "Journal.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T11:11:33.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Journal.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.cpp",
+              "RelativeDocumentMoniker": "Journal.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Journal.cpp",
+              "RelativeToolTip": "Journal.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T11:20:20.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exceptions.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.cpp",
+              "RelativeDocumentMoniker": "Exceptions.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.cpp",
+              "RelativeToolTip": "Exceptions.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T11:54:09.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SCMS_Project.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\SCMS_Project.cpp",
+              "RelativeDocumentMoniker": "SCMS_Project.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\SCMS_Project.cpp",
+              "RelativeToolTip": "SCMS_Project.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T08:47:17.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HostelBlock.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.cpp",
+              "RelativeDocumentMoniker": "HostelBlock.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelBlock.cpp",
+              "RelativeToolTip": "HostelBlock.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T12:47:31.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Utils.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.h",
+              "RelativeDocumentMoniker": "Utils.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.h",
+              "RelativeToolTip": "Utils.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T17:43:16.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:45:27.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Utils.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.cpp",
+              "RelativeDocumentMoniker": "Utils.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Utils.cpp",
+              "RelativeToolTip": "Utils.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T17:44:27.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Reports.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.h",
+              "RelativeDocumentMoniker": "Reports.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.h",
+              "RelativeToolTip": "Reports.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T17:45:51.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reports.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.cpp",
+              "RelativeDocumentMoniker": "Reports.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reports.cpp",
+              "RelativeToolTip": "Reports.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T17:46:42.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Room.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.cpp",
+              "RelativeDocumentMoniker": "Room.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.cpp",
+              "RelativeToolTip": "Room.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T12:42:44.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HostelManager.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.h",
+              "RelativeDocumentMoniker": "HostelManager.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.h",
+              "RelativeToolTip": "HostelManager.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T13:27:06.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HostelManager.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.cpp",
+              "RelativeDocumentMoniker": "HostelManager.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\HostelManager.cpp",
+              "RelativeToolTip": "HostelManager.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T13:28:17.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Room.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.h",
+              "RelativeDocumentMoniker": "Room.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Room.h",
+              "RelativeToolTip": "Room.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:41:28.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Reportable.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reportable.h",
+              "RelativeDocumentMoniker": "Reportable.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Reportable.h",
+              "RelativeToolTip": "Reportable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:49:27.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Accommodation.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Accommodation.h",
+              "RelativeDocumentMoniker": "Accommodation.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Accommodation.h",
+              "RelativeToolTip": "Accommodation.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:39:46.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Course.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.h",
+              "RelativeDocumentMoniker": "Course.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Course.h",
+              "RelativeToolTip": "Course.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvxoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:54:42.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Student.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.h",
+              "RelativeDocumentMoniker": "Student.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.h",
+              "RelativeToolTip": "Student.h",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvwcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:23:28.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FeeRecord.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.h",
+              "RelativeDocumentMoniker": "FeeRecord.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.h",
+              "RelativeToolTip": "FeeRecord.h",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:14:51.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Invoice.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.cpp",
+              "RelativeDocumentMoniker": "Invoice.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.cpp",
+              "RelativeToolTip": "Invoice.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T12:19:31.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Invoice.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.h",
+              "RelativeDocumentMoniker": "Invoice.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Invoice.h",
+              "RelativeToolTip": "Invoice.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T12:17:52.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FeeRecord.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.cpp",
+              "RelativeDocumentMoniker": "FeeRecord.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\FeeRecord.cpp",
+              "RelativeToolTip": "FeeRecord.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T12:16:26.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Exceptions.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.h",
+              "RelativeDocumentMoniker": "Exceptions.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Exceptions.h",
+              "RelativeToolTip": "Exceptions.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T11:52:23.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Book.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.h",
+              "RelativeDocumentMoniker": "Book.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.h",
+              "RelativeToolTip": "Book.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T11:08:13.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Book.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.cpp",
+              "RelativeDocumentMoniker": "Book.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Book.cpp",
+              "RelativeToolTip": "Book.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T11:18:58.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LibraryItem.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.cpp",
+              "RelativeDocumentMoniker": "LibraryItem.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\LibraryItem.cpp",
+              "RelativeToolTip": "LibraryItem.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T11:17:19.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Staff.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.cpp",
+              "RelativeDocumentMoniker": "Staff.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.cpp",
+              "RelativeToolTip": "Staff.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:39:14.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Staff.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.h",
+              "RelativeDocumentMoniker": "Staff.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Staff.h",
+              "RelativeToolTip": "Staff.h",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:37:57.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Faculty.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.cpp",
+              "RelativeDocumentMoniker": "Faculty.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.cpp",
+              "RelativeToolTip": "Faculty.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:33:11.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Faculty.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.h",
+              "RelativeDocumentMoniker": "Faculty.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Faculty.h",
+              "RelativeToolTip": "Faculty.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:31:45.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GradStudent.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.cpp",
+              "RelativeDocumentMoniker": "GradStudent.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.cpp",
+              "RelativeToolTip": "GradStudent.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:29:34.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GradStudent.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.h",
+              "RelativeDocumentMoniker": "GradStudent.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\GradStudent.h",
+              "RelativeToolTip": "GradStudent.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:27:49.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Student.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.cpp",
+              "RelativeDocumentMoniker": "Student.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Student.cpp",
+              "RelativeToolTip": "Student.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:24:40.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Person.cpp",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.cpp",
+              "RelativeDocumentMoniker": "Person.cpp",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.cpp",
+              "RelativeToolTip": "Person.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-06-21T09:13:42.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Person.h",
+              "DocumentMoniker": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.h",
+              "RelativeDocumentMoniker": "Person.h",
+              "ToolTip": "C:\\Users\\S.S.T\\source\\repos\\SCMS_Project\\Person.h",
+              "RelativeToolTip": "Person.h",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-06-21T09:06:47.951Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
